@@ -1,0 +1,26 @@
+[
+  {
+    "name": "工程笔记",
+    "description": "你正在看的这个博客。Markdown 写文章，JSON 写站点资料，Actions 负责发布。",
+    "tags": ["Vue 3", "Vite", "GitHub Pages"],
+    "href": "https://github.com",
+    "year": "2026",
+    "status": "维护中"
+  },
+  {
+    "name": "流水线演示",
+    "description": "从最小的测试、编译、部署三步，长成现在这套内容校验加静态发布。",
+    "tags": ["CI", "CD"],
+    "href": "/posts/ship-with-github-actions",
+    "year": "2026",
+    "status": "可运行"
+  },
+  {
+    "name": "组件备忘",
+    "description": "列表、文章页、搜索和主题切换拆开之后，替换皮肤时不用再翻构建脚本。",
+    "tags": ["Vue", "组件"],
+    "href": "/posts/vue3-folder-layout",
+    "year": "2026",
+    "status": "笔记"
+  }
+]

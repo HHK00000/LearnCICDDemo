@@ -1,0 +1,32 @@
+{
+  "name": "工程笔记",
+  "description": "关于 Vue、TypeScript 和持续交付的个人博客。替换 config 与 content 后，它就是你的站点。",
+  "url": "",
+  "lang": "zh-CN",
+  "since": "2024",
+  "pageSize": 5,
+  "hero": {
+    "eyebrow": "Vue 3 · TypeScript · CI/CD",
+    "title": "写完文章，推上去，流水线负责剩下的事",
+    "lede": "这是一个由本地文件驱动的博客。文章放在 content/posts 的 Markdown 里，站名、导航、项目和友链放在 config 的 JSON 里。换成你的内容后再 push，GitHub Actions 会测试、编译并发布到 Pages。"
+  },
+  "nav": [
+    { "label": "首页", "to": "/" },
+    { "label": "文章", "to": "/posts" },
+    { "label": "归档", "to": "/archive" },
+    { "label": "专题", "to": "/categories" },
+    { "label": "项目", "to": "/projects" },
+    { "label": "友链", "to": "/links" },
+    { "label": "关于", "to": "/about" }
+  ],
+  "footerNote": "内容来自 content 与 config。页脚里的提交号用来确认这次 Pages 是不是最新一次编译。",
+  "announcement": {
+    "text": "示例公告：改 config/site.json 的 announcement 就能换掉这句话。",
+    "href": "/posts/ship-with-github-actions"
+  },
+  "features": {
+    "search": true,
+    "themeToggle": true,
+    "showBuildMeta": true
+  }
+}

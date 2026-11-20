@@ -1,0 +1,12 @@
+{
+  "name": "抗",
+  "role": "Software Engineer",
+  "bio": "写前端，也把发布流程当成产品的一部分。这个博客模板里的示例文章，是我给自己留的工程备忘。",
+  "location": "中国",
+  "avatarText": "抗",
+  "skills": ["Vue 3", "TypeScript", "Vite", "GitHub Actions"],
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com" },
+    { "label": "邮箱", "href": "mailto:hello@example.com" }
+  ]
+}

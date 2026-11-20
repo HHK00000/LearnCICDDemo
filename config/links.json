@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Vue.js",
+    "url": "https://cn.vuejs.org",
+    "description": "组合式 API 与单文件组件的文档。",
+    "avatarText": "V"
+  },
+  {
+    "name": "Vite",
+    "url": "https://cn.vite.dev",
+    "description": "本地开发服务器和正式构建。",
+    "avatarText": "Vi"
+  },
+  {
+    "name": "TypeScript",
+    "url": "https://www.typescriptlang.org",
+    "description": "给数据边界和组件 props 补上类型。",
+    "avatarText": "TS"
+  },
+  {
+    "name": "GitHub Actions",
+    "url": "https://docs.github.com/actions",
+    "description": "测试、编译和 Pages 部署用的工作流。",
+    "avatarText": "A"
+  },
+  {
+    "name": "MDN",
+    "url": "https://developer.mozilla.org",
+    "description": "查 CSS、DOM 和可访问性时先打开这里。",
+    "avatarText": "M"
+  }
+]

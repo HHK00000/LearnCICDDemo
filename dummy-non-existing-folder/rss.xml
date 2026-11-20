@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>工程笔记</title>
+    <link>http://localhost:4173/</link>
+    <description>关于 Vue、TypeScript 和持续交付的个人博客。替换 config 与 content 后，它就是你的站点。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 19 Nov 2026 09:21:53 GMT</lastBuildDate>
+    <item>
+      <title>提交之后，让流水线把站点送到 Pages</title>
+      <link>http://localhost:4173/posts/ship-with-github-actions</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/ship-with-github-actions</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <category>持续交付</category>
+      <description>一次 push 如何串起测试、编译和 GitHub Pages，以及为什么 Pull Request 不能直接发布。</description>
+    </item>
+    <item>
+      <title>GitHub Pages 上的前端路由为什么需要 404.html</title>
+      <link>http://localhost:4173/posts/spa-on-github-pages</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/spa-on-github-pages</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <category>持续交付</category>
+      <description>刷新文章页时，Pages 并不认识 Vue Router 的路径。构建阶段会补一份回跳页面，把地址交还给前端。</description>
+    </item>
+    <item>
+      <title>从失败日志里读一次没有部署的构建</title>
+      <link>http://localhost:4173/posts/read-a-failed-pipeline</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/read-a-failed-pipeline</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+      <category>持续交付</category>
+      <description>Actions 红了的时候，先分清是测试、内容校验还是 Pages 权限，再决定改哪一个文件。</description>
+    </item>
+    <item>
+      <title>这条流水线里，测试到底在挡住什么</title>
+      <link>http://localhost:4173/posts/what-to-test-in-ci</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/what-to-test-in-ci</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+      <category>持续交付</category>
+      <description>CI 不负责证明文章写得好看，它负责在发布前拦住会让整站起不来的数据。</description>
+    </item>
+    <item>
+      <title>Vite 的 base 决定了资源路径，不决定文章内容</title>
+      <link>http://localhost:4173/posts/vite-base-and-env</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/vite-base-and-env</guid>
+      <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
+      <category>持续交付</category>
+      <description>项目页、用户页和自定义域名要的是不同的公共路径。配错时页面能开，样式和脚本会 404。</description>
+    </item>
+    <item>
+      <title>把博客当成一组可替换的文件</title>
+      <link>http://localhost:4173/posts/markdown-as-data</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/markdown-as-data</guid>
+      <pubDate>Wed, 06 May 2026 00:00:00 GMT</pubDate>
+      <category>工程实践</category>
+      <description>文章是 Markdown，其余站点资料是 JSON。弄清每一类文件管什么，换皮换内容都不会改到流水线。</description>
+    </item>
+    <item>
+      <title>博客路由按内容类型拆，而不是按文章拆</title>
+      <link>http://localhost:4173/posts/routes-for-a-blog</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/routes-for-a-blog</guid>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 GMT</pubDate>
+      <category>前端</category>
+      <description>列表、标签、专题、归档和正文各是一条路由。新文章自动出现，因为路由不认识具体标题。</description>
+    </item>
+    <item>
+      <title>Vue 3 博客不必把所有逻辑塞进一个页面</title>
+      <link>http://localhost:4173/posts/vue3-folder-layout</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/vue3-folder-layout</guid>
+      <pubDate>Sat, 14 Feb 2026 00:00:00 GMT</pubDate>
+      <category>前端</category>
+      <description>路由、内容装载和展示组件分开之后，换一篇文章不用打开任何 .vue 文件。</description>
+    </item>
+    <item>
+      <title>组合式函数只做一件会重复的事</title>
+      <link>http://localhost:4173/posts/composition-patterns</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/composition-patterns</guid>
+      <pubDate>Tue, 02 Dec 2025 00:00:00 GMT</pubDate>
+      <category>前端</category>
+      <description>主题、标题和代码复制从页面里抽走之后，文章页剩下的就是数据和目录。</description>
+    </item>
+    <item>
+      <title>合并前我只看这几件事</title>
+      <link>http://localhost:4173/posts/review-checklist</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/review-checklist</guid>
+      <pubDate>Thu, 18 Sep 2025 00:00:00 GMT</pubDate>
+      <category>工程实践</category>
+      <description>代码评审清单不替代流水线。它补上测试不会看的那一层：链接、命名和这次改动会不会让读者迷路。</description>
+    </item>
+    <item>
+      <title>用一套变量同时养活浅色和深色</title>
+      <link>http://localhost:4173/posts/theme-tokens</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/theme-tokens</guid>
+      <pubDate>Thu, 03 Jul 2025 00:00:00 GMT</pubDate>
+      <category>前端</category>
+      <description>颜色不写死在组件里。主题切换只改 html 上的 data-theme，卡片、代码和页眉跟着变量走。</description>
+    </item>
+    <item>
+      <title>类型收窄要发生在数据进组件之前</title>
+      <link>http://localhost:4173/posts/typescript-narrowing</link>
+      <guid isPermaLink="true">http://localhost:4173/posts/typescript-narrowing</guid>
+      <pubDate>Sat, 12 Apr 2025 00:00:00 GMT</pubDate>
+      <category>工程实践</category>
+      <description>JSON 和 Markdown 进仓库时都是字符串。先在解析器里收成明确的结构，页面里就不必到处猜测。</description>
+    </item>
+  </channel>
+</rss>

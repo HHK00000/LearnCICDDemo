@@ -1,14 +1,35 @@
 {
   "name": "cicd-learn-demo",
   "version": "1.0.0",
-  "description": "提交代码后自动测试、编译并部署的 CI/CD 学习 Demo",
+  "description": "用 Vue 3 与 TypeScript 编写、由 Markdown 和 JSON 驱动、经 GitHub Actions 发布的博客",
   "private": true,
+  "type": "module",
   "scripts": {
-    "test": "node --test",
-    "build": "node scripts/build.js",
-    "start": "npx --yes serve dist -p 4173"
+    "dev": "vite",
+    "start": "vite preview --host 127.0.0.1 --port 4173",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
+    "test": "vitest run",
+    "build": "npm run typecheck && vite build"
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "js-yaml": "^4.1.0",
+    "markdown-it": "^14.1.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.5",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4",
+    "vue-tsc": "^2.2.0"
   }
 }

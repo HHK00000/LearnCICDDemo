@@ -1,7 +1,17 @@
+# 推送到 main：测试 → 类型检查与编译 → 部署 GitHub Pages。
+# Pull Request 只跑测试和编译，不部署。
+# 项目页默认 base 为 /仓库名/。
+# 仓库名以 .github.io 结尾时自动使用根路径。
+# 自定义域名挂在根路径时，把 Actions Variable VITE_BASE 设为 / 。
+
 name: CI/CD
+
 on:
   push:
-    branches: [ main ]
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -9,45 +19,48 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  build:
+  test-and-build:
+    name: 测试并编译
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: 拉取代码
         uses: actions/checkout@v4
 
-      # 新增：安装 Node
-      - name: Setup Node.js
+      - name: 安装 Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
-          cache: 'npm'
+          node-version: 20
+          cache: npm
 
-      # 新增：安装依赖
-      - name: Install dependencies
-        run: npm install
+      - name: 安装依赖
+        run: npm ci
 
-      # 新增：执行打包命令，和package.json里scripts的build保持一致
-      - name: Build project
+      - name: 自动测试
+        run: npm test
+
+      - name: 类型检查并编译
         run: npm run build
+        env:
+          VITE_BASE: ${{ vars.VITE_BASE }}
 
-      # 上传打包产物，path改为dist（vite/vue默认输出dist）
-      - name: Upload artifact
+      - name: 上传站点产物
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist'
+          path: dist
 
-  # 单独部署job，依赖build完成后才执行
   deploy:
-    needs: build
+    name: 部署到 GitHub Pages
+    needs: test-and-build
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - name: 发布站点
+        id: deploy
         uses: actions/deploy-pages@v4
