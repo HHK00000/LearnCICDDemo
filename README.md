@@ -9,6 +9,12 @@
                               └─ 发布 GitHub Pages
 ```
 
+## 流水线运行后，页面访问地址
+
+```txt
+https://hhk00000.github.io/LearnCICDDemo/
+```
+
 ## 仓库里有什么
 
 | 路径 | 作用 |
@@ -29,7 +35,7 @@ npm run build
 npm start
 ```
 
-浏览器打开 http://localhost:4173 ，应能看到看板。本地编译时提交号会显示为 `local`；真正由 GitHub Actions 编译时才会写入真实 SHA。
+浏览器打开 <http://localhost:4173> ，应能看到看板。本地编译时提交号会显示为 `local`；真正由 GitHub Actions 编译时才会写入真实 SHA。
 
 ## 接到 GitHub 并打开自动部署
 
@@ -45,9 +51,9 @@ git remote add origin https://github.com/<你的用户名>/<仓库名>.git
 git push -u origin main
 ```
 
-3. 打开仓库 **Settings → Pages → Build and deployment → Source**，选 **GitHub Actions**。
-4. 打开仓库 **Actions** 标签页，应能看到名为 `CI/CD` 的工作流正在跑。
-5. 全部变绿后，Pages 地址一般是：
+1. 打开仓库 **Settings → Pages → Build and deployment → Source**，选 **GitHub Actions**。
+2. 打开仓库 **Actions** 标签页，应能看到名为 `CI/CD` 的工作流正在跑。
+3. 全部变绿后，Pages 地址一般是：
 
 ```text
 https://<你的用户名>.github.io/<仓库名>/
@@ -66,8 +72,8 @@ git commit -m "chore: 更新发布公告"
 git push
 ```
 
-3. 到 Actions 看这次运行：应先出现「测试并编译」，再出现「部署到 GitHub Pages」。
-4. 刷新 Pages 站点，公告、提交号、编译时间都会更新。
+1. 到 Actions 看这次运行：应先出现「测试并编译」，再出现「部署到 GitHub Pages」。
+2. 刷新 Pages 站点，公告、提交号、编译时间都会更新。
 
 ## 流水线怎么读
 
